@@ -4,6 +4,7 @@ date: 2025-12-24 11:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [android, network, cleartext, mitm, interception, traffic-analysis]
 toc: true
+description: "Android network basics for testers: the INTERNET permission, cleartext traffic settings and what an attacker on the network can see."
 ---
 
 ## Network Requests on Android

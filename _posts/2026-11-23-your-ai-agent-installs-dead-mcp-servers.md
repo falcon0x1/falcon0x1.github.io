@@ -4,9 +4,11 @@ date: 2026-11-23 09:00:00 +0200
 categories: [AI Security, Supply Chain]
 tags: [mcp, ai-agents, npm, supply-chain, deprecated, llm, appsec, defense]
 toc: true
+description: "AI coding agents pick MCP servers from training data, including archived ones that will never be patched. How to find and control them."
+image:
+  path: /assets/img/ai-agents-dead-mcp-servers.webp
+  alt: "An AI agent installs an archived MCP server from memory"
 ---
-
-![AI agents and dead MCP servers: the agent picks an MCP server name from its training data, installs it from npm, and the server may be archived with known bugs and no fixes coming. No dependency file, no CVE, and a routine Node install in EDR. The fix is to find MCP configs, approve one server per service, and check npm deprecated status](/assets/img/ai-agents-dead-mcp-servers.webp)
 
 ## 𓂀 You asked the agent for a "GitHub MCP". What did it install?
 

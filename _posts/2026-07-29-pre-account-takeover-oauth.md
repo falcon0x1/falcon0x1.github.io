@@ -4,6 +4,7 @@ date: 2026-07-29 10:00:00 +0200
 categories: [Web Security, Authentication]
 tags: [oauth, account-takeover, pre-ato, authentication, web-security]
 toc: true
+description: "Pre-account takeover: the attacker registers your email first, you sign up later with Google, and the app hands your new account to them."
 ---
 
 ## Okay so what even is "Pre" Account Takeover?

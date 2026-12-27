@@ -4,9 +4,11 @@ date: 2026-11-29 09:00:00 +0200
 categories: [Web Security, Supply Chain]
 tags: [third-party-scripts, csp, sri, watering-hole, mobile, n-day, appsec, defense]
 toc: true
+description: "A tampered third-party analytics script served exploits to phone visitors. Why every script inherits your site's trust, and what to do."
+image:
+  path: /assets/img/analytics-script-attack.webp
+  alt: "A third-party script runs with your site's trust"
 ---
-
-![A third-party analytics script is tampered with and pushes exploits to iPhone and Android visitors. Sekoia linked it to APT29 with moderate-to-high confidence, and the flaws were already patched. Two lessons: a third-party script inherits your site's trust, and a patch only counts once installed. Inventory scripts, enforce CSP and SRI, and update staff phones](/assets/img/analytics-script-attack.webp)
 
 ## 𓂀 You never wrote that script. Your visitors still run it.
 

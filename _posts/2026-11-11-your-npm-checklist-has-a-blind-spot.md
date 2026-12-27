@@ -4,9 +4,11 @@ date: 2026-11-11 14:30:00 +0200
 categories: [Supply Chain, Node.js]
 tags: [npm, supply-chain, node, dependencies, lockfile, ethereum, polinrider, appsec, defense]
 toc: true
+description: "Turning off npm install scripts is not enough: hijacked packages that run on import, and what to check instead."
+image:
+  path: /assets/img/npm-install-scripts-blind-spot.webp
+  alt: "No install hooks: the malicious code runs on import"
 ---
-
-![PolinRider: the new npm threat is malware without install scripts. It runs on import, reads its server address from the Ethereum blockchain, then downloads more code. ignore-scripts blocks only the install-time row. Check if you are exposed, harden for the next one, and questions for managers](/assets/img/npm-install-scripts-blind-spot.webp)
 
 ## 𓂀 Okay so what's the standard npm advice?
 

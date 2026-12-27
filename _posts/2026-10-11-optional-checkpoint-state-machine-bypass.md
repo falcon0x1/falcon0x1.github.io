@@ -4,6 +4,7 @@ date: 2026-10-11 10:00:00 +0200
 categories: [Web Security, Business Logic]
 tags: [business-logic, state-machine, api-security, authorization, workflow-bypass]
 toc: true
+description: "Multi-step flows where the server never enforces the order: skipping a mandatory proof step, and how to report the impact accurately."
 ---
 
 ## Okay so what even is a "state-machine bypass"?

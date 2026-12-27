@@ -4,6 +4,7 @@ date: 2026-01-04 16:30:00 +0200
 categories: [Web Security, Pentesting]
 tags: [enumeration, brute-force, python, automation, hydra, burp-suite]
 toc: true
+description: "User enumeration through verbose errors, weak reset tokens and HTTP Basic Auth cracking, from manual checks to custom Python automation."
 ---
 
 ## Introduction

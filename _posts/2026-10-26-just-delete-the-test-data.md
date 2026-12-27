@@ -4,6 +4,7 @@ date: 2026-10-26 09:00:00 +0300
 categories: [Cloud Security, Storage]
 tags: [firebase, gcs, cloud-storage, data-cleanup, bucket-security, pentest-ops]
 toc: true
+description: "The most dangerous easy task on an engagement: cleaning up test data mixed with real customer files, and the reasoning traps behind it."
 ---
 
 ## 𓂀 The scariest moment isn't the exploit

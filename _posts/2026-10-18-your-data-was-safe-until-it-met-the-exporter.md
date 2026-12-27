@@ -4,9 +4,11 @@ date: 2026-10-18 10:00:00 +0200
 categories: [Web Security, XSS]
 tags: [xss, stored-xss, dom-xss, output-encoding, csp, export-injection, api-security]
 toc: true
+description: "Stored XSS has two halves. A payload stays harmless on every screen until a PDF or print exporter builds raw HTML and runs it."
+image:
+  path: /assets/img/export-xss-trap.webp
+  alt: "Stored raw, escaped on screen, executed by the exporter"
 ---
-
-![The Export XSS Trap: the dashboard auto-escapes the payload into harmless text, but the PDF exporter builds raw HTML and executes it in the app origin, stealing the session token](/assets/img/export-xss-trap.webp)
 
 ## 𓂀 Okay so what even is this one?
 

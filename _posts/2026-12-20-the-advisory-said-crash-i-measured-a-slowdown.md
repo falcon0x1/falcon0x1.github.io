@@ -4,9 +4,11 @@ date: 2026-12-20 10:00:00 +0200
 categories: [Web Security, Methodology]
 tags: [cve-triage, dos, multipart, api-security, pentesting, methodology]
 toc: true
+description: "A High CVE claimed a crash. Measuring reachability, real cost and a baseline probe showed a slowdown instead. A CVE is a hypothesis."
+image:
+  path: /assets/img/advisory-said-crash.webp
+  alt: "The claim, the measured reality, and the takeaway"
 ---
-
-![A framework advisory claims a few megabytes of multipart parts crash the server. Measured on a real API: auth ran before the parser on most routes, one million parts cost about ten seconds of server work with no crash, and p95 latency rose from about 120 ms to about 950 ms with zero failed requests. A CVE is a claim; a finding is a measurement](/assets/img/advisory-said-crash.webp)
 
 Okay so let's be honest: when a High CVE lands on a dependency you are running, the easiest thing in the world is to paste the advisory into a ticket and call it a finding.
 

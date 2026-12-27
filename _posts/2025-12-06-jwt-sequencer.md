@@ -10,6 +10,7 @@ tags:
   - pentesting
   - api-security
 toc: true
+description: "How weak JWT implementations lead to auth bypass and privilege escalation, and how to measure token randomness with Burp Sequencer."
 ---
 
 ## Summary
