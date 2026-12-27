@@ -4,6 +4,7 @@ date: 2025-12-21 21:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [android, pentesting, activities, intents, attack-surface]
 toc: true
+description: "Mapping an Android app's attack surface: activities, exported components and intents as the main entry point for untrusted input."
 ---
 
 ## TL;DR

@@ -4,6 +4,7 @@ date: 2026-02-11 15:00:00 +0200
 categories: [Mobile Security, Research]
 tags: [android, content-provider, exploitation, pentesting]
 toc: true
+description: "Android content providers as a gated warehouse: how exported providers leak data and how to test them for SQL injection and path traversal."
 ---
 
 ## The Mental Model: What is a Content Provider?

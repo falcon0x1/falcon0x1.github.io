@@ -4,9 +4,11 @@ date: 2026-11-09 17:00:00 +0200
 categories: [API Security, Session Management]
 tags: [websocket, socketio, engineio, logout, session, authentication, revocation, pentest]
 toc: true
+description: "Logout revoked the token, but the open WebSocket kept delivering live events. Why revocation must reach every channel, and how to test it."
+image:
+  path: /assets/img/websocket-outlived-logout.webp
+  alt: "Logout revoked the token, the open socket kept listening"
 ---
-
-![Your WebSocket outlived your logout: the HTTP side shows the token revoked, but the live WebSocket is still connected and still receiving notifications, room updates and messages until the token expires. The fix is to make logout, refresh and token revocation close every live socket for that session](/assets/img/websocket-outlived-logout.webp)
 
 ## 𓂀 You clicked "log out". Did everything log out?
 

@@ -4,6 +4,7 @@ date: 2026-01-22 13:28:00 +0200
 categories: [security, web-llm-attacks]
 tags: [llm, prompt-injection, api-security, web-security, notes]
 toc: true
+description: "Short review notes on web LLM attacks and defenses: prompt injection, excessive agency and how LLM features break in real apps."
 ---
 
 ## Why these notes exist

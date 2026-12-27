@@ -4,6 +4,7 @@ date: 2025-12-19 10:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [apktool, jadx, reversing, android, pentesting]
 toc: true
+description: "APK reversing basics: aligning and signing, apktool for resources and smali, and jadx for near-source Java decompilation."
 ---
 
 ## TL;DR

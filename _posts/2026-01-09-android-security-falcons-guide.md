@@ -4,6 +4,7 @@ date: 2026-01-09
 categories: [Android, Pentesting]
 tags: [Android Security, Permissions, Attack Surface, Mobile Pentesting]
 toc: true
+description: "Exported components and permissions explained as the foundation of the Android attack surface, with a tester's checklist."
 ---
 
 ## Target

@@ -4,6 +4,7 @@ date: 2025-12-17 10:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [android, intents, activities, pentesting, hextree]
 toc: true
+description: "Android intents and exported activities from a pentester's view: why incoming intent data is attacker-controlled and where logic abuse starts."
 ---
 
 ## TL;DR

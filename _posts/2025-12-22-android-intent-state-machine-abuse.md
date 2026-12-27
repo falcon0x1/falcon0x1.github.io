@@ -4,6 +4,7 @@ date: 2025-12-22 10:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [android, intents, logic-bugs, adb, pentesting]
 toc: true
+description: "Abusing intent-driven state machines in exported activities with adb: when intents control application logic, the client state can be skipped."
 ---
 
 ## TL;DR

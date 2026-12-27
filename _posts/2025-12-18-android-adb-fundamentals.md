@@ -4,6 +4,7 @@ date: 2025-12-18 16:01:07 +0200
 categories: [Android, Mobile Security]
 tags: [adb, android, pentesting, hextree, mobile]
 toc: true
+description: "ADB fundamentals for Android pentesting: file access, app management, logging and launching activities from the analyst's side."
 ---
 
 ## TL;DR

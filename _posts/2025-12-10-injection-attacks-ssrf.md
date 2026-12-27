@@ -12,6 +12,7 @@ tags:
   - command-injection
   - ssrf
 toc: true
+description: "Fuzzing APIs for injection and server-side request forgery: how untrusted input reaches backend queries, commands and internal requests."
 ---
 
 ## Summary

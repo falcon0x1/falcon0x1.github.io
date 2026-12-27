@@ -4,6 +4,7 @@ date: 2025-12-07 10:00:00 +0200
 categories: [API, Authorization]
 tags: [api-security, bola, bfla, idor, pentesting]
 toc: true
+description: "Hands-on notes on BOLA and BFLA, the two API authorization bugs that are simple to exploit, easy to miss and often lead to data exposure."
 ---
 
 ## Summary

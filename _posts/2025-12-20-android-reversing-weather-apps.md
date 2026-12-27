@@ -4,6 +4,7 @@ date: 2025-12-20 10:00:00 +0200
 categories: [Android, Mobile Security]
 tags: [android, reversing, jadx, api-security, pentesting]
 toc: true
+description: "Reversing real weather apps to find backend APIs and keys, and why obfuscation does not protect client-side secrets."
 ---
 
 ## TL;DR

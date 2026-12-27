@@ -4,6 +4,7 @@ date: 2025-12-23 12:00:00 +0200
 categories: [Android Security, Exploitation]
 tags: [intents, deep-links, pentesting, android, owasp-masvs]
 toc: true
+description: "Intent redirects, implicit intent interception, deep links and the Chrome intent scheme: how Android routing becomes an attack path."
 ---
 
 ### Intent Redirects: The Middleman Attack

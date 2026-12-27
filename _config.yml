@@ -21,7 +21,7 @@ tagline: Security Writeups & Learning Notes # it will display as the subtitle
 favicon: /assets/img/favicons/favicon.svg
 
 description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+  Web, API and Android security write-ups from real penetration testing: logic flaws, authorization bugs, CVE triage and mobile attack surface.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -65,7 +65,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: # TODO(operator): GoatCounter site code, e.g. falcon0x1
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
@@ -79,7 +79,7 @@ analytics:
 
 # Page views settings
 pageviews:
-  provider: # now only supports 'goatcounter'
+  provider: # set to goatcounter once analytics.goatcounter.id is filled in
 
 # Prefer color scheme setting.
 #
@@ -106,7 +106,7 @@ avatar: https://github.com/falcon0x1.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: # string, local or CORS resources
+social_preview_image: /assets/img/site-preview.webp # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true
