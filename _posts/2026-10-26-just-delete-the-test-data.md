@@ -5,6 +5,9 @@ categories: [Cloud Security, Storage]
 tags: [firebase, gcs, cloud-storage, data-cleanup, bucket-security, pentest-ops]
 toc: true
 description: "The most dangerous easy task on an engagement: cleaning up test data mixed with real customer files, and the reasoning traps behind it."
+image:
+  path: /assets/img/previews/just-delete-the-test-data.webp
+  alt: "Build delete lists from database references"
 ---
 
 ## 𓂀 The scariest moment isn't the exploit
