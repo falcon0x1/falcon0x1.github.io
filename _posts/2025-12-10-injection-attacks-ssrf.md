@@ -13,6 +13,9 @@ tags:
   - ssrf
 toc: true
 description: "Fuzzing APIs for injection and server-side request forgery: how untrusted input reaches backend queries, commands and internal requests."
+image:
+  path: /assets/img/previews/injection-attacks-ssrf.webp
+  alt: "API injection attacks and SSRF"
 ---
 
 ## Summary

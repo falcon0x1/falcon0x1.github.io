@@ -5,6 +5,9 @@ categories: [security, web-llm-attacks]
 tags: [llm, prompt-injection, api-security, web-security, notes]
 toc: true
 description: "Short review notes on web LLM attacks and defenses: prompt injection, excessive agency and how LLM features break in real apps."
+image:
+  path: /assets/img/previews/llm-security-attacks-notes.webp
+  alt: "Web LLM attacks and defenses"
 ---
 
 ## Why these notes exist

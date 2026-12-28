@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [android, intents, activities, pentesting, hextree]
 toc: true
 description: "Android intents and exported activities from a pentester's view: why incoming intent data is attacker-controlled and where logic abuse starts."
+image:
+  path: /assets/img/previews/android-intents-and-activities.webp
+  alt: "Android intents and activities"
 ---
 
 ## TL;DR
