@@ -5,6 +5,9 @@ categories: [Web Security, Authentication]
 tags: [oauth, account-takeover, pre-ato, authentication, web-security]
 toc: true
 description: "Pre-account takeover: the attacker registers your email first, you sign up later with Google, and the app hands your new account to them."
+image:
+  path: /assets/img/previews/pre-account-takeover-oauth.webp
+  alt: "Pre-account takeover via OAuth"
 ---
 
 ## Okay so what even is "Pre" Account Takeover?

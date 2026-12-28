@@ -5,6 +5,9 @@ categories: [Web Security, Business Logic]
 tags: [business-logic, state-machine, api-security, authorization, workflow-bypass]
 toc: true
 description: "Multi-step flows where the server never enforces the order: skipping a mandatory proof step, and how to report the impact accurately."
+image:
+  path: /assets/img/previews/optional-checkpoint-state-machine-bypass.webp
+  alt: "Skipping the verification checkpoint"
 ---
 
 ## Okay so what even is a "state-machine bypass"?

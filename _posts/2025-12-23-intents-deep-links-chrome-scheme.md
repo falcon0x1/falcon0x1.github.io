@@ -5,11 +5,13 @@ categories: [Android Security, Exploitation]
 tags: [intents, deep-links, pentesting, android, owasp-masvs]
 toc: true
 description: "Intent redirects, implicit intent interception, deep links and the Chrome intent scheme: how Android routing becomes an attack path."
+image:
+  path: /assets/img/previews/intents-deep-links-chrome-scheme.webp
+  alt: "Intent redirect: malicious intent to protected activity"
 ---
 
 ### Intent Redirects: The Middleman Attack
 
-![Intent Redirect Diagram](/assets/img/intent_redirect_diagram.png)
 
 The "Intent Redirect" vulnerability class occurs when an exported component (Activity, Service, etc.) accepts a nested Intent as an extra and launches it. This allows an attacker to route a malicious Intent through a vulnerable app to reach a non-exported component.
 

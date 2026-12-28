@@ -11,6 +11,9 @@ tags:
   - api-security
 toc: true
 description: "How weak JWT implementations lead to auth bypass and privilege escalation, and how to measure token randomness with Burp Sequencer."
+image:
+  path: /assets/img/previews/jwt-sequencer.webp
+  alt: "Burp Sequencer token analysis"
 ---
 
 ## Summary
