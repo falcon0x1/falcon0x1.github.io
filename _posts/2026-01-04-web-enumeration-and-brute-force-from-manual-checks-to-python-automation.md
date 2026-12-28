@@ -5,6 +5,9 @@ categories: [Web Security, Pentesting]
 tags: [enumeration, brute-force, python, automation, hydra, burp-suite]
 toc: true
 description: "User enumeration through verbose errors, weak reset tokens and HTTP Basic Auth cracking, from manual checks to custom Python automation."
+image:
+  path: /assets/img/previews/web-enumeration-and-brute-force-from-manual-checks-to-python-automation.webp
+  alt: "Web enumeration and brute force"
 ---
 
 ## Introduction
