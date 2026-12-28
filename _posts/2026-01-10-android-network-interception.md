@@ -13,7 +13,7 @@ This guide outlines a structured methodology for intercepting network traffic an
 
 ## Summary photo
 
-![android-flowchart](assets/img/android-flowchart.png)
+![android-flowchart](/assets/img/android-flowchart.png)
 
 ## The Methodology
 

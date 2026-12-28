@@ -5,6 +5,9 @@ categories: [Mobile Security, Research]
 tags: [android, content-provider, exploitation, pentesting]
 toc: true
 description: "Android content providers as a gated warehouse: how exported providers leak data and how to test them for SQL injection and path traversal."
+image:
+  path: /assets/img/previews/the-gated-warehouse-android-content-providers.webp
+  alt: "Content provider attack surface"
 ---
 
 ## The Mental Model: What is a Content Provider?

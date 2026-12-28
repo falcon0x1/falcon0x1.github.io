@@ -5,11 +5,13 @@ categories: [Android, Mobile Security]
 tags: [android, network, cleartext, mitm, interception, traffic-analysis]
 toc: true
 description: "Android network basics for testers: the INTERNET permission, cleartext traffic settings and what an attacker on the network can see."
+image:
+  path: /assets/img/previews/android-cleartext-network-interception.webp
+  alt: "How an Android app request travels"
 ---
 
 ## Network Requests on Android
 
-![](/assets/img/android-http-request.png)
 Android applications are not allowed to perform blocking network operations on the main (UI) thread. Any direct HTTP request executed on the main thread will trigger `NetworkOnMainThreadException`. This design choice prevents UI freezes but also forces developers to offload networking into background executors, threads, or async frameworks. From a security perspective, this separation is important because network behavior often becomes harder to trace and audit when hidden behind abstractions.
 
 ## INTERNET Permission

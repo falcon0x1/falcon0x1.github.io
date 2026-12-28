@@ -63,7 +63,7 @@ This is how real assessments are done when time is limited.
 
 ## API Discovery
 
-![jadx global search revealing weather API endpoint and API key](/assets/img/jadx-global-search.png)
+![jadx global search revealing the weather API endpoint](/assets/img/jadx-global-search.png)
 
 Using jadx’s global search quickly revealed:
 
