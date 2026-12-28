@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [android, pentesting, activities, intents, attack-surface]
 toc: true
 description: "Mapping an Android app's attack surface: activities, exported components and intents as the main entry point for untrusted input."
+image:
+  path: /assets/img/previews/android-attack-surface-activities-intents.webp
+  alt: "Activities and intents attack surface"
 ---
 
 ## TL;DR

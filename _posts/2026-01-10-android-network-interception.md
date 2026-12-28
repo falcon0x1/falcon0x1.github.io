@@ -5,6 +5,9 @@ categories: [Mobile Security, Android]
 tags: [android, burpsuite, frida, ssl pinning, hextree, zip slip]
 toc: true
 description: "A structured method for intercepting Android traffic: network security config, API levels, certificate trust and where interception breaks."
+image:
+  path: /assets/img/previews/android-network-interception.webp
+  alt: "Android network traffic interception"
 ---
 
 𓅃 In the world of Android Penetration Testing, visibility is everything. If you cannot see the network traffic, you are effectively blind to potential vulnerabilities like IDORs, API flaws, or data leakage. Man-in-the-Middle (MitM) attacks allow us to inspect this traffic, but modern Android security features often block these attempts by default.

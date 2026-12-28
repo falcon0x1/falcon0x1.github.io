@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [adb, android, pentesting, hextree, mobile]
 toc: true
 description: "ADB fundamentals for Android pentesting: file access, app management, logging and launching activities from the analyst's side."
+image:
+  path: /assets/img/previews/android-adb-fundamentals.webp
+  alt: "ADB fundamentals"
 ---
 
 ## TL;DR

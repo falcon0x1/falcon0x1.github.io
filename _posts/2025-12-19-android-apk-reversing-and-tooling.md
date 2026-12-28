@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [apktool, jadx, reversing, android, pentesting]
 toc: true
 description: "APK reversing basics: aligning and signing, apktool for resources and smali, and jadx for near-source Java decompilation."
+image:
+  path: /assets/img/previews/android-apk-reversing-and-tooling.webp
+  alt: "APK reversing and tooling"
 ---
 
 ## TL;DR

@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [android, intents, logic-bugs, adb, pentesting]
 toc: true
 description: "Abusing intent-driven state machines in exported activities with adb: when intents control application logic, the client state can be skipped."
+image:
+  path: /assets/img/previews/android-intent-state-machine-abuse.webp
+  alt: "Intent exploitation via state machines"
 ---
 
 ## TL;DR

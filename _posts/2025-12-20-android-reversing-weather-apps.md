@@ -5,6 +5,9 @@ categories: [Android, Mobile Security]
 tags: [android, reversing, jadx, api-security, pentesting]
 toc: true
 description: "Reversing real weather apps to find backend APIs and keys, and why obfuscation does not protect client-side secrets."
+image:
+  path: /assets/img/previews/android-reversing-weather-apps.webp
+  alt: "Weather apps and API discovery"
 ---
 
 ## TL;DR

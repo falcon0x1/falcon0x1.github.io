@@ -11,6 +11,9 @@ tags:
   - business-logic
 toc: true
 description: "Notes on improper assets management and mass assignment: forgotten API versions and over-trusting object binding that lead to account takeover."
+image:
+  path: /assets/img/previews/improper-assets-management-mass-assignment.webp
+  alt: "Improper assets management and mass assignment"
 ---
 
 ## Summary

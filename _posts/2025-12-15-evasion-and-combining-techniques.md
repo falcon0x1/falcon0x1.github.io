@@ -14,6 +14,9 @@ tags:
   - business-logic
 toc: true
 description: "Finding a bug is rarely the end. How bypassing controls and chaining weaknesses turns basic API findings into real impact."
+image:
+  path: /assets/img/previews/evasion-and-combining-techniques.webp
+  alt: "Evasion and chaining weaknesses"
 ---
 
 ## Summary
